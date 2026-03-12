@@ -1,0 +1,36 @@
+2026-03-10 21:14:02.349 +05:30 [INF] User profile is available. Using 'C:\Users\siddh\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-10 21:14:03.216 +05:30 [INF] Now listening on: https://localhost:7113
+2026-03-10 21:14:03.218 +05:30 [INF] Now listening on: http://localhost:5134
+2026-03-10 21:14:03.429 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-10 21:14:03.431 +05:30 [INF] Hosting environment: Development
+2026-03-10 21:14:03.432 +05:30 [INF] Content root path: D:\Project\HRMS_Cqrs\WebApi
+2026-03-10 21:14:06.683 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7113/swagger/index.html - null null
+2026-03-10 21:14:07.385 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7113/swagger/index.html - 200 null text/html;charset=utf-8 721.6653ms
+2026-03-10 21:14:07.490 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7113/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-10 21:14:07.496 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7113/_vs/browserLink - null null
+2026-03-10 21:14:07.675 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7113/_framework/aspnetcore-browser-refresh.js - 200 13748 application/javascript; charset=utf-8 184.3903ms
+2026-03-10 21:14:08.208 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7113/_vs/browserLink - 200 null text/javascript; charset=UTF-8 711.5033ms
+2026-03-10 21:14:08.305 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7113/swagger/v1/swagger.json - null null
+2026-03-10 21:14:08.849 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7113/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 543.6486ms
+2026-03-10 21:14:30.128 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7113/department - application/json 33
+2026-03-10 21:14:30.141 +05:30 [INF] CORS policy execution successful.
+2026-03-10 21:14:31.345 +05:30 [INF] Executing endpoint 'WebApi.Controllers.DepartmentController.Create (WebApi)'
+2026-03-10 21:14:31.382 +05:30 [INF] Route matched with {action = "Create", controller = "Department"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Application.ModelDto.Request.DepartmentDto, System.Threading.CancellationToken) on controller WebApi.Controllers.DepartmentController (WebApi).
+2026-03-10 21:14:31.391 +05:30 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-03-10 21:14:32.316 +05:30 [WRN] No store type was specified for the decimal property 'GrossSalary' on entity type 'Payroll'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-03-10 21:14:32.321 +05:30 [WRN] No store type was specified for the decimal property 'NetSalary' on entity type 'Payroll'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-03-10 21:14:32.324 +05:30 [WRN] No store type was specified for the decimal property 'Rate' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-03-10 21:14:32.327 +05:30 [WRN] No store type was specified for the decimal property 'Allowances' on entity type 'SalaryStructure'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-03-10 21:14:32.328 +05:30 [WRN] No store type was specified for the decimal property 'BasicSalary' on entity type 'SalaryStructure'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-03-10 21:14:32.329 +05:30 [WRN] No store type was specified for the decimal property 'Deductions' on entity type 'SalaryStructure'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-03-10 21:14:32.330 +05:30 [WRN] No store type was specified for the decimal property 'HRA' on entity type 'SalaryStructure'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-03-10 21:14:33.924 +05:30 [INF] Executed DbCommand (218ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Deparments] ([Name], [Status])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1);
+2026-03-10 21:14:33.981 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Int32'.
+2026-03-10 21:14:33.994 +05:30 [INF] Executed action WebApi.Controllers.DepartmentController.Create (WebApi) in 2606.2968ms
+2026-03-10 21:14:33.996 +05:30 [INF] Executed endpoint 'WebApi.Controllers.DepartmentController.Create (WebApi)'
+2026-03-10 21:14:34.008 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7113/department - 200 null application/json; charset=utf-8 3879.994ms

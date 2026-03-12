@@ -1,0 +1,17 @@
+D:\Project\HRMS_Cqrs\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+D:\Project\HRMS_Cqrs\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+D:\Project\HRMS_Cqrs\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+D:\Project\HRMS_Cqrs\Infrastructure\bin\Debug\net8.0\Application.dll
+D:\Project\HRMS_Cqrs\Infrastructure\bin\Debug\net8.0\Domain.dll
+D:\Project\HRMS_Cqrs\Infrastructure\bin\Debug\net8.0\Application.pdb
+D:\Project\HRMS_Cqrs\Infrastructure\bin\Debug\net8.0\Domain.pdb
+D:\Project\HRMS_Cqrs\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+D:\Project\HRMS_Cqrs\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\HRMS_Cqrs\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+D:\Project\HRMS_Cqrs\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+D:\Project\HRMS_Cqrs\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+D:\Project\HRMS_Cqrs\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+D:\Project\HRMS_Cqrs\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+D:\Project\HRMS_Cqrs\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+D:\Project\HRMS_Cqrs\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+D:\Project\HRMS_Cqrs\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll

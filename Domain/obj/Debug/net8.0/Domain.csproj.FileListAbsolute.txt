@@ -1,0 +1,11 @@
+D:\Project\HRMS_Cqrs\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Project\HRMS_Cqrs\Domain\bin\Debug\net8.0\Domain.dll
+D:\Project\HRMS_Cqrs\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Project\HRMS_Cqrs\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\HRMS_Cqrs\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Project\HRMS_Cqrs\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Project\HRMS_Cqrs\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Project\HRMS_Cqrs\Domain\obj\Debug\net8.0\Domain.dll
+D:\Project\HRMS_Cqrs\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Project\HRMS_Cqrs\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Project\HRMS_Cqrs\Domain\obj\Debug\net8.0\ref\Domain.dll

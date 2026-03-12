@@ -1,0 +1,7 @@
+D:\Project\HRMS_Cqrs\MvcUI\obj\Release\net8.0\PubTmp\Out\MvcUI.exe
+D:\Project\HRMS_Cqrs\MvcUI\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+D:\Project\HRMS_Cqrs\MvcUI\obj\Release\net8.0\PubTmp\Out\appsettings.json
+D:\Project\HRMS_Cqrs\MvcUI\obj\Release\net8.0\PubTmp\Out\MvcUI.dll
+D:\Project\HRMS_Cqrs\MvcUI\obj\Release\net8.0\PubTmp\Out\MvcUI.deps.json
+D:\Project\HRMS_Cqrs\MvcUI\obj\Release\net8.0\PubTmp\Out\MvcUI.runtimeconfig.json
+D:\Project\HRMS_Cqrs\MvcUI\obj\Release\net8.0\PubTmp\Out\MvcUI.pdb

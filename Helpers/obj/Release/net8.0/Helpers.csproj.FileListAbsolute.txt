@@ -1,0 +1,11 @@
+D:\Project\HRMS_Cqrs\Helpers\bin\Release\net8.0\Helpers.deps.json
+D:\Project\HRMS_Cqrs\Helpers\bin\Release\net8.0\Helpers.dll
+D:\Project\HRMS_Cqrs\Helpers\bin\Release\net8.0\Helpers.pdb
+D:\Project\HRMS_Cqrs\Helpers\obj\Release\net8.0\Helpers.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\HRMS_Cqrs\Helpers\obj\Release\net8.0\Helpers.AssemblyInfoInputs.cache
+D:\Project\HRMS_Cqrs\Helpers\obj\Release\net8.0\Helpers.AssemblyInfo.cs
+D:\Project\HRMS_Cqrs\Helpers\obj\Release\net8.0\Helpers.csproj.CoreCompileInputs.cache
+D:\Project\HRMS_Cqrs\Helpers\obj\Release\net8.0\Helpers.dll
+D:\Project\HRMS_Cqrs\Helpers\obj\Release\net8.0\refint\Helpers.dll
+D:\Project\HRMS_Cqrs\Helpers\obj\Release\net8.0\Helpers.pdb
+D:\Project\HRMS_Cqrs\Helpers\obj\Release\net8.0\ref\Helpers.dll

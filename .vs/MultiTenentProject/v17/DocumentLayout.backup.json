@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\HRMS_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{52D3C5D1-E7E0-4D4F-AD5D-06CC55073F79}|Infrastructure\\Infrastructure.csproj|d:\\hrms_project\\infrastructure\\repository\\attendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52D3C5D1-E7E0-4D4F-AD5D-06CC55073F79}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\attendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEF58511-F040-4AE0-AEFB-84EB475D7D62}|Application\\Application.csproj|d:\\hrms_project\\application\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEF58511-F040-4AE0-AEFB-84EB475D7D62}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4DF962A-DB54-4732-9CBB-1E57271912B9}|Persistance\\Persistance.csproj|d:\\hrms_project\\persistance\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4DF962A-DB54-4732-9CBB-1E57271912B9}|Persistance\\Persistance.csproj|solutionrelative:persistance\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{796663BE-9B68-4E37-8365-BE0297259267}|Domain\\Domain.csproj|d:\\hrms_project\\domain\\entities\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{796663BE-9B68-4E37-8365-BE0297259267}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52D3C5D1-E7E0-4D4F-AD5D-06CC55073F79}|Infrastructure\\Infrastructure.csproj|d:\\hrms_project\\infrastructure\\repository\\designationsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52D3C5D1-E7E0-4D4F-AD5D-06CC55073F79}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repository\\designationsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\HRMS_Project\\Application\\Interfaces\\IApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IApplicationDbContext.cs",
+              "ToolTip": "D:\\HRMS_Project\\Application\\Interfaces\\IApplicationDbContext.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:47:18.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\HRMS_Project\\Persistance\\Context\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Persistance\\Context\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\HRMS_Project\\Persistance\\Context\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Persistance\\Context\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:46:47.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "D:\\HRMS_Project\\Domain\\Entities\\Attendance.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Attendance.cs",
+              "ToolTip": "D:\\HRMS_Project\\Domain\\Entities\\Attendance.cs",
+              "RelativeToolTip": "Domain\\Entities\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:44:08.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DesignationsRepository.cs",
+              "DocumentMoniker": "D:\\HRMS_Project\\Infrastructure\\Repository\\DesignationsRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\DesignationsRepository.cs",
+              "ToolTip": "D:\\HRMS_Project\\Infrastructure\\Repository\\DesignationsRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\DesignationsRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:41:49.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AttendanceRepository.cs",
+              "DocumentMoniker": "D:\\HRMS_Project\\Infrastructure\\Repository\\AttendanceRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repository\\AttendanceRepository.cs",
+              "ToolTip": "D:\\HRMS_Project\\Infrastructure\\Repository\\AttendanceRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repository\\AttendanceRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:42:11.572Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
